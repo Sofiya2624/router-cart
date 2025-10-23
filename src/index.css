@@ -1,0 +1,241 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body,html{
+  padding: 0;
+  margin: 0;
+  background-color: #c5c5c5;
+}
+.root{
+  width: 100%;
+  height: 100vh;
+}
+.wholeContainer{
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+.headerContainer{
+  padding: 20px 30px;
+  background: #182d27;
+  width: 100%;
+  box-sizing: border-box;
+}
+.logo{
+  float: left;
+  width: 5%;
+}
+
+.clear:before,.clear:after
+{
+  content: " ";
+  display: table;
+}
+.clear:after
+{
+  clear: both;
+}
+.cartBtn{
+  float: right;
+  border: none;
+  outline: none;
+  width: 100px;
+  height: 30px;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+}
+.count{
+  position: absolute;
+  background: #21ffb8;
+  border-radius: 50%;
+  top: -12px;
+  height: 25px;
+  width: 25px;
+  right: -8px;
+}
+
+.cardParant{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.cardDiv{
+  width: calc(100% / 5);
+  background: #FFF;
+  margin-left: 20px;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 5px;
+
+  /* ✅ Fix for height alignment */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cardDiv img{
+  width: 40%;
+  display: block;
+  margin: auto;
+  height: 130px;
+  object-fit: contain;
+}
+
+.title{
+  font-size: 22px;
+  font-weight: bold;
+  color: #182e27;
+  margin: 24px 0px 10px 0px;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;  
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 60px; 
+}
+
+.price{
+  font-size: 16px;
+  margin: 0px 0px 10px 0px;
+  color: #182e279c;
+}
+
+.btn{
+  width: 80%;
+  margin: auto;
+  display: block;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background-color: #182e27;
+  color: #FFF;
+  font-size: 18px;
+  padding: 10px 0px;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.cartContain{
+  height: 100%;
+  width: 100%;
+  background-color: #000000ad;
+}
+
+.cartBx{
+    margin: auto;
+    height: 100%;
+    background-color: #182e27;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.closeIcon{
+  height: 20px;
+  float: right;
+  cursor: pointer;
+}
+
+.cartTitleTxt{
+  float: left;
+  color: #FFF;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.listParent{
+  list-style: none;
+    margin-top: 20px;
+    overflow: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cartList{
+    width: 100%;
+    border: 1px solid #FFF;
+    border-radius: 5px;
+    padding: 10px 40px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.listImg{
+    width: 5%;
+}
+.listTitle{
+    color: #FFF;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    width: 57%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;  
+}
+.listPrice{
+    font-size: 16px;
+    color: #a3a3a3;
+}
+
+.removeBtn{
+  padding: 10px 40px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #182f27;
+  font-weight: bold;
+}
+.totalBx{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.totalTx{
+  color: #FFF;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.totalValue{
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 500;
+}
+.emptyTxt{
+    text-align: center;
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.bottomBtn{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.addBtn{
+    height: 30px;
+    width: 30px;
+    outline: none;
+    background: #FFF;
+    color: #182f27;
+    border: 1px solid #182f27;
+    border-radius: 5px;
+    cursor: pointer;
+}
